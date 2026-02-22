@@ -1,0 +1,17 @@
+# Credentials & secrets
+.env
+credentials.json
+token.json
+contacts.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# App data
+sent_emails.json
+outreach_config.json
+
+# OS
+.DS_Store
