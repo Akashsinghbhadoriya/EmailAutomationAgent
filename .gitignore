@@ -12,6 +12,20 @@ __pycache__/
 # App data
 sent_emails.json
 outreach_config.json
+yc_founders.csv
+yc_founders.json
+yc_founders_raw.json
+
+# Utility scripts (data processing only)
+enrich_domains.py
+generate_embeddings.py
+guess_emails.py
+scrape_yc_founders.py
+upload_to_supabase.py
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
 
 # OS
 .DS_Store

@@ -6,3 +6,7 @@ flask
 python-dotenv
 requests
 beautifulsoup4
+supabase
+fastapi
+uvicorn
+dnspython
